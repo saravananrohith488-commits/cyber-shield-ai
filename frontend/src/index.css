@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F8F3E8] text-[#332A24] font-sans antialiased selection:bg-[#A96542] selection:text-white min-h-screen relative overflow-x-hidden text-sm;
+  }
+
+  h1 {
+    @apply text-2xl font-semibold text-[#332A24] tracking-tight;
+  }
+
+  h2 {
+    @apply text-base font-semibold text-[#332A24] tracking-tight;
+  }
+
+  h3 {
+    @apply text-sm font-semibold text-[#332A24];
+  }
+}
+
+/* Professional SOC Panel Box Shadow */
+.soc-panel {
+  background-color: #FFFDF8;
+  border: 1px solid #DED3C5;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(63, 51, 40, 0.06);
+}
+
+/* Subtle Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1E9DC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DED3C5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A96542;
+}
